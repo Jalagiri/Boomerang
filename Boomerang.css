@@ -1,0 +1,100 @@
+*{
+   padding:0;
+   margin:0;
+   box-sizing: border-box;
+   scroll-behavior: smooth;
+}
+
+/* <-- Header section --> */
+
+nav{
+    z-index: 1;
+    position: sticky;
+    top: 0px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100px;
+    background-image: linear-gradient( pink,grey);
+}
+.left{
+    width: 35%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.left img{
+    height: 100px;
+    width: 60px;
+}
+.middle{
+    width: 30%;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    transition: all 0.2s;
+    
+}
+a:hover{
+    color: white;
+    
+}
+.right{
+    width: 35%;
+    
+}
+
+input,button{
+    padding-left: 5px;
+    border-radius: 10px;
+    height: 40px;
+}
+
+/* <----Main section  Home ---->*/
+
+main img{
+    height: 90vh;
+}
+
+/* <----Aside section  About ---->*/
+
+aside video{
+    width: 100%;
+}
+
+/* <---- Section Area for Catalog ---->*/
+
+section{
+    background-image: linear-gradient( pink,grey,pink);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+section img{
+    height: 80vh;
+   mix-blend-mode: multiply;
+}
+
+#var ul{
+    font-size: x-large;
+    padding: 20px;
+}
+
+/* <----Footer section   ---->*/
+
+footer{
+    height: 20vh;
+    text-align: center;
+   background-image: linear-gradient( pink,grey); 
+}
+#fcontent{
+
+   font-size: x-large;
+}
+footer img{
+    height: 20vh;
+    width: 20%;
+    mix-blend-mode: multiply;
+}
