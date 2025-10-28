@@ -8,19 +8,19 @@
 </head>
 <body>
     <center>
-        <div class="signin">
+        <div class="signup">
             <form action="C:\Users\achyu\OneDrive\Desktop\cinepool\Boomerang.html" method="post" class="formtag">
         <fieldset>
             <center><legend id="head"><h1><b>Sign Up </b></h1></legend></center>
-            <input type="text" placeholder="Username">
+            <input type="text" placeholder="Username" id="Username">
             <br>
-            <input type="email" placeholder="Email">
+            <input type="email" placeholder="Email" id="Email">
             <br>  
-            <input type="tel" placeholder="Phone number">
+            <input type="tel" placeholder="Phone number" id="Phone Number">
             <br>
-            <input type="password" placeholder="password">
+            <input type="password" placeholder="password" id="Password">
             <br><br>
-            <button style="background-color:gray">Singup</button>
+            <button style="background-color:gray" onclick="signup()">Singup</button>
             <button style="background-color:gray">cancel</button>
             <br><br>
            <b>Already User?</b>
@@ -29,5 +29,18 @@
     </form>
         </div>
     </center>
+    <Script>
+    function signup(){
+        let name=document.getElementById("Username")
+        let email=document.getElementById("Email")
+        let phoneNumber=document.getElementById("Phone Number")
+        let password=document.getElementById("Password")
+        localStorage.setItem("Username",name)
+        localStorage.setItem("Email",email)
+        localStorage.setItem("Phone Number",phoneNumber)
+        localStorage.setItem("UserPassword",password)
+    }
+</Script>
 </body>
+
 </html>
